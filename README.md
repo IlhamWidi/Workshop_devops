@@ -20,6 +20,12 @@
 | 6 | Centralized Logging dengan Fluent Bit dan PostgreSQL | [bab-06](bab-06/README.md) |
 | 7 | Monitoring Resource dengan Prometheus, cAdvisor, Node Exporter, dan Grafana | [bab-07](bab-07/README.md) |
 
+## Tugas PMB
+
+| Tugas | Kasus | Laporan |
+|---|---|---|
+| PMB DevSecOps Lab | Skenario 22 — Timeout dependency (Paket B) | [pmb](pmb/README.md) |
+
 ## Lingkungan Praktikum
 
 | Komponen | Versi |
@@ -34,6 +40,7 @@
 
 - **Bab 1–5:** semua perintah dijalankan ulang di VM pada 29 November 2026. Blok `console` berisi transkrip asli (prompt, perintah, dan keluarannya). Baris progres unduhan image dan build diringkas menjadi satu baris penanda (`… [N baris progres dipangkas] …` atau `… [N layer berstatus Already exists] …`).
 - **Bab 6–7:** bukti berupa tangkapan layar dari rekaman demo 24 November 2026 (Paket B: Bab 6 poin 6, Bab 7 poin 16). Query soal evaluasi 5 Bab 6 dijalankan pada 29 November 2026 dan dicantumkan sebagai transkrip.
+- **PMB:** bukti berupa berkas evidence asli (`reports/`) dari run yang direkam 24 November 2026, mencakup Tahap A (baseline), Tahap B (failure injection), dan Tahap C (recovery).
 - Berkas `.env` dan kredensial tidak disertakan di repositori ini.
 
 ## Struktur Repositori
@@ -49,7 +56,8 @@
 ├── bab-06/
 │   ├── README.md
 │   └── img/
-└── bab-07/
-    ├── README.md
-    └── img/
+├── bab-07/
+│   ├── README.md
+│   └── img/
+└── pmb/README.md
 ```
